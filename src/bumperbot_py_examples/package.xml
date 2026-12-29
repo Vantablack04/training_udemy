@@ -3,9 +3,9 @@
 <package format="3">
   <name>bumperbot_py_examples</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="fobangoma72@gmail.com">itachi</maintainer>
-  <license>TODO: License declaration</license>
+  <description>Premiers nœuds ROS 2 en Python : publisher, subscriber, paramètres et calcul de pose relative entre deux tortues de turtlesim.</description>
+  <maintainer email="fobangoma72@gmail.com">Fortune NGOMA</maintainer>
+  <license>Apache-2.0</license>
 
   <exec_depend>rclpy</exec_depend>
   <exec_depend>std_msgs</exec_depend>

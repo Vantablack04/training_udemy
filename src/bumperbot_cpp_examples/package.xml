@@ -3,9 +3,9 @@
 <package format="3">
   <name>bumperbot_cpp_examples</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="fobangoma72@gmail.com">itachi</maintainer>
-  <license>TODO: License declaration</license>
+  <description>Emplacement des exemples ROS 2 en C++ du cours (squelette, à compléter).</description>
+  <maintainer email="fobangoma72@gmail.com">Fortune NGOMA</maintainer>
+  <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 

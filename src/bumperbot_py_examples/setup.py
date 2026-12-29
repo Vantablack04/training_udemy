@@ -13,10 +13,10 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='itachi',
+    maintainer='Fortune NGOMA',
     maintainer_email='fobangoma72@gmail.com',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    description='Premiers nœuds ROS 2 en Python : publisher, subscriber, paramètres et calcul de pose relative entre deux tortues de turtlesim.',
+    license='Apache-2.0',
     extras_require={
         'test': [
             'pytest',
